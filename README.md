@@ -6,7 +6,7 @@ A compact, independent practice collection for C Programming Fundamentals exams.
 
 ## Exercises
 
-### Level 0 (11)
+### Level 0 (6)
 
 - [first_word](first_word.c)
 - [fizzbuzz](fizzbuzz.c)
@@ -15,7 +15,7 @@ A compact, independent practice collection for C Programming Fundamentals exams.
 - [ft_strcpy](ft_strcpy.c)
 - [ft_swap](ft_swap.c)
 
-### Level 1 (6)
+### Level 1 (3)
 
 - [ft_atoi](ft_atoi.c)
 - [ft_strcmp](ft_strcmp.c)
@@ -26,7 +26,7 @@ A compact, independent practice collection for C Programming Fundamentals exams.
 - [ft_list_size](ft_list_size.c)
 - [ft_range](ft_range.c)
 
-### Level 3 (5)
+### Level 3 (3)
 
 - [ft_itoa](ft_itoa.c)
 - [ft_list_foreach](ft_list_foreach.c)
