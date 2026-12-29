@@ -6,12 +6,12 @@
 /*   By: midriss <mdriss@learner.42.tech>           +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/17 15:17:47 by midriss           #+#    #+#             */
-/*   Updated: 2026/12/17 15:17:48 by midriss          ###   ########.fr       */
+/*   Updated: 2026/12/21 16:48:38 by midriss          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 typedef struct s_list
 {
     struct s_list *next;
-    void *content;
+    int data;
 }           t_list

@@ -6,7 +6,7 @@
 /*   By: midriss <mdriss@learner.42.tech>           +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/17 15:16:53 by midriss           #+#    #+#             */
-/*   Updated: 2026/12/17 15:16:54 by midriss          ###   ########.fr       */
+/*   Updated: 2026/12/21 16:49:37 by midriss          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -16,7 +16,7 @@ void	ft_list_foreach(t_list *begin_list, void (*f)(void *))
 {
 	while (begin_list)
 	{
-		f(begin_list->content);
+		f(begin_list->data);
 		begin_list = begin_list->next;
 	}
 }

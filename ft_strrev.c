@@ -6,7 +6,7 @@
 /*   By: midriss <mdriss@learner.42.tech>           +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/17 15:18:49 by midriss           #+#    #+#             */
-/*   Updated: 2026/12/17 15:18:50 by midriss          ###   ########.fr       */
+/*   Updated: 2026/12/21 15:38:07 by midriss          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -21,19 +21,25 @@ int	ft_strlen(char *str)
 	return (i);
 }
 
+void	swap(char *a, char *b)
+{
+	int	tmp;
+
+	tmp = *a;
+	*a = *b;
+	*b = tmp;
+}
+
 char	*ft_strrev(char *str)
 {
-	int		i;
-	int		len;
-	char	tmp;
+	int	i;
+	int	len;
 
 	len = ft_strlen(str) - 1;
 	i = 0;
 	while (len > i)
 	{
-		tmp = str[i];
-		str[i] = str[len];
-		str[len] = tmp;
+		swap(&str[i], &str[len]);
 		i++;
 		len--;
 	}
